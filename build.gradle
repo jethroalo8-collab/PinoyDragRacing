@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.pinoydrag.racing'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.pinoydrag.racing'
+        minSdk 21
+        targetSdk 34
+        versionCode 6
+        versionName '6.0'
+    }
+}
